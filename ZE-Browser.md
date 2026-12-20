@@ -3,10 +3,6 @@
 > **Current version: 1.4.1** (stable) — [download it here](https://github.com/sidexhustle/ZEBrowser/releases/latest).
 > Windows 10 or 11 (64-bit). No installation, no account, no cloud, free.
 
-![ZE Browser with synthetic accounts in three groups; the active account is highlighted](https://raw.githubusercontent.com/sidexhustle/ZEBrowser/main/docs/screenshots/desktop-main-1920x1080.png)
-
-*Screenshots show made-up accounts and a local test page.*
-
 ---
 
 ## Contents
@@ -69,8 +65,6 @@ Starting it again brings the open window to the front. Two copies in different f
 
 Tip: accounts of the same website are told apart by name, colour, picture/initials and the website badge, so you never post from the wrong one.
 
-![Adding an account: name, website address, group, colour and picture](https://raw.githubusercontent.com/sidexhustle/ZEBrowser/main/docs/screenshots/desktop-add-account.png)
-
 ## Everyday use
 
 - **Tabs:** each account has its own tabs (Ctrl+T new tab, Ctrl+W close, Ctrl+Shift+T reopen). Open tabs come back after a restart.
@@ -93,8 +87,6 @@ Use one account's page on your second monitor while you keep working in the main
 2. **Drag the window** to your second monitor (grab it by its top row) and maximize it if you like.
 3. Keep using the main window: switch accounts with one click as usual. The tab window keeps its page.
 
-![A tab in its own window: the account, back, forward, reload, home, address bar and "Move back to main window" in one row](https://raw.githubusercontent.com/sidexhustle/ZEBrowser/main/docs/screenshots/desktop-tab-window.png)
-
 - **The tab window's top row:** the account it belongs to (picture, name, website), **Back**, **Forward**, **Reload**, **Home**, the **address bar**, the saved-password key, zoom and **Move back to main window**. Ctrl+F finds in its page; website questions (permissions, *Save password?*) appear in that window.
 - **Close the tab window** (its **X**, Alt+F4 or Ctrl+W) and the page goes back into the main window's tabs — nothing reloads and the account you are looking at does not change. **Move back to main window** also shows it there.
 - In the main window the tab is marked with a small window symbol. Selecting it shows **Show window** (brings the window to the front) and **Move back here**.
@@ -114,8 +106,6 @@ Use one account's page on your second monitor while you keep working in the main
   - **Sign out and clear everything** — removes cookies and website storage of **this account only**; its open pages reload signed out. Name, group, tabs and settings stay. Other accounts are not touched.
 - **Delete an account:** right-click → *Delete account…* — asks first, then removes the account and its login data from this computer (your account on the website itself is not deleted).
 
-![Clear website data of one account: clear the cache, or sign out and clear everything](https://raw.githubusercontent.com/sidexhustle/ZEBrowser/main/docs/screenshots/desktop-clear-website-data.png)
-
 ## Saving memory: sleeping accounts
 
 - At start-up only the last used account loads; others load when you open them.
@@ -123,8 +113,6 @@ Use one account's page on your second monitor while you keep working in the main
 - Right-click → *Sleep now*, or *Never sleep* for accounts that must stay awake.
 - Accounts never fall asleep automatically while they play audio, use the camera or microphone, download a file, have a popup open or have a tab in its own window.
 - **Memory use:** Settings › Performance › *Memory use* shows how much memory each awake account uses, the shared part of ZE Browser and the total, with a **Sleep** button per account.
-
-![Settings › Performance: sleeping, memory use per account and never-sleep exceptions](https://raw.githubusercontent.com/sidexhustle/ZEBrowser/main/docs/screenshots/desktop-settings-performance.png)
 
 ## Notifications
 
@@ -139,12 +127,6 @@ Use one account's page on your second monitor while you keep working in the main
 - **Saving without signing in:** type the username and password on the page, click the key → **Save the login on this page**.
 - **Managing:** Settings › **Passwords** lists your saved passwords per account (website and username). The **eye** shows a password, the **copy** button copies it, *Delete* removes it; *Offer to save passwords* switches the question off. A shown password hides itself again after 30 seconds.
 - **Safety:** each password belongs to **one account and one exact website** — another account (even on the same website) or another website never gets it. Passwords are filled only when you click *Fill* in the toolbar, never because of something a page does, and they are encrypted for your Windows user. *Clear website data* keeps them; deleting an account deletes them.
-
-![After signing in: Save the password for this account?](https://raw.githubusercontent.com/sidexhustle/ZEBrowser/main/docs/screenshots/desktop-prompt-save-password.png)
-
-![The key in the toolbar fills the saved password of this account](https://raw.githubusercontent.com/sidexhustle/ZEBrowser/main/docs/screenshots/desktop-login-fill-menu.png)
-
-![Settings › Passwords with a shown (synthetic) password](https://raw.githubusercontent.com/sidexhustle/ZEBrowser/main/docs/screenshots/desktop-settings-passwords.png)
 
 ## Privacy and safety
 
@@ -170,8 +152,6 @@ All personal data is in the **`data`** folder next to `app`. Treat it like a bro
 - **Automatic copies:** if the settings file is ever damaged, ZE Browser offers to restore the newest good copy instead of starting empty. Logins are not affected.
 - **Moving to a new computer:** on the old one, *Export…* with *Include saved passwords*. On the new one, download and start ZE Browser, choose **Import a configuration…** on the welcome screen, pick the file and enter the file password. Your accounts, groups, pictures, settings and saved passwords are there. Each website asks you to sign in once (logins never leave a computer): click the key → *Fill* → *Log in*.
 - **Copying the whole folder** to another PC or Windows user also brings accounts and settings, but logins and saved passwords are encrypted for the old Windows user: Settings › Passwords marks them "saved on another computer" — import your export file to restore them.
-
-![Settings › Backup and restore](https://raw.githubusercontent.com/sidexhustle/ZEBrowser/main/docs/screenshots/desktop-settings-backup.png)
 
 ## Updating
 
