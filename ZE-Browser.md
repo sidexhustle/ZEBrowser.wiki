@@ -12,18 +12,19 @@
 3. [First steps](#first-steps)
 4. [Everyday use](#everyday-use)
 5. [Second monitor: a tab in its own window](#second-monitor-a-tab-in-its-own-window)
-6. [Accounts and groups](#accounts-and-groups)
-7. [Saving memory: sleeping accounts](#saving-memory-sleeping-accounts)
-8. [Notifications](#notifications)
-9. [Saved passwords](#saved-passwords)
-10. [Privacy and safety](#privacy-and-safety)
-11. [Your data, backups and moving to another PC](#your-data-backups-and-moving-to-another-pc)
-12. [Updating](#updating)
-13. [Keyboard shortcuts](#keyboard-shortcuts)
-14. [Troubleshooting](#troubleshooting)
-15. [Known limitations](#known-limitations)
-16. [Asking for changes](#asking-for-changes)
-17. [About the project](#about-the-project)
+6. [Bookmarks](#bookmarks)
+7. [Accounts and groups](#accounts-and-groups)
+8. [Saving memory: sleeping accounts](#saving-memory-sleeping-accounts)
+9. [Notifications](#notifications)
+10. [Saved passwords](#saved-passwords)
+11. [Privacy and safety](#privacy-and-safety)
+12. [Your data, backups and moving to another PC](#your-data-backups-and-moving-to-another-pc)
+13. [Updating](#updating)
+14. [Keyboard shortcuts](#keyboard-shortcuts)
+15. [Troubleshooting](#troubleshooting)
+16. [Known limitations](#known-limitations)
+17. [Asking for changes](#asking-for-changes)
+18. [About the project](#about-the-project)
 
 ---
 
@@ -95,6 +96,19 @@ Use one account's page on your second monitor while you keep working in the main
 - **After a restart** your tab windows come back on the same monitor, position and size. If that monitor is not connected, they open on one you can see.
 - Closing the **main** window closes ZE Browser, tab windows included — they reopen next time.
 - You can open several tab windows, also of different accounts. An account with a tab window never falls asleep automatically; *Sleep now* on it closes its window.
+- Tab windows show the **bookmarks bar** too: a click opens the bookmark in that window.
+
+## Bookmarks
+
+Bookmarks are **shared by all accounts and groups**: the same bookmarks bar is below the address bar whichever account you use, and a bookmark opens in the account you are using.
+
+- **Bookmark a page:** click the **star** at the right end of the address bar, or press **Ctrl+D**. A small panel lets you change the name, choose a folder, or **Remove** it. A filled star means the page is already bookmarked (Ctrl+D then edits it instead of adding it again).
+- **Open:** click a bookmark to open it in the current tab. **Ctrl+click** or **middle-click** opens it in a new tab in the background.
+- **Folders:** a folder on the bar opens a menu; folders inside it open submenus — as deep as you like. Bookmarks that do not fit on the bar are in the **»** menu at its end.
+- **Organise:** right-click the bar or a bookmark → *Open in new tab*, *Edit…* (name, address, folder), *Delete*, *Add bookmark…*, *Add folder…*. All bookmarks as a list: **Settings › Bookmarks** (Ctrl+Shift+O) — open folders, edit, move up/down or into another folder (*Edit…*), delete. Deleting a folder that still contains bookmarks asks first.
+- **Show or hide the bar:** **Ctrl+Shift+B**, right-click the bar → *Show bookmarks bar*, or Settings › Bookmarks.
+- **From Chrome or Edge to ZE Browser:** in Chrome, *Bookmark manager* (Ctrl+Shift+O) › **⋮** › *Export bookmarks*; in Edge, *Favorites* › **⋯** › *Export favorites*. Then in ZE Browser: Settings › Bookmarks › **Import…** and choose that file. Like in Chrome: if your bookmarks bar is empty, the bookmarks-bar items go onto it and the rest into a folder **Imported**; otherwise everything goes into a new folder **Imported** (or *Imported (1)*, …). Entries that are not web pages (for example bookmarklets) are skipped and counted.
+- **From ZE Browser to Chrome or Edge:** Settings › Bookmarks › **Export…** saves a bookmarks file. In Chrome: *Import bookmarks and settings* › *Bookmarks HTML file*; in Edge: *Import browser data* › *Favorites or bookmarks HTML file*.
 
 ## Accounts and groups
 
@@ -145,14 +159,14 @@ All personal data is in the **`data`** folder next to `app`. Treat it like a bro
 
 | In `data\` | Contents |
 |---|---|
-| `application.db` | Groups, accounts, open tabs, settings, remembered permissions, saved passwords (encrypted for your Windows user) |
+| `application.db` | Groups, accounts, open tabs, settings, remembered permissions, saved passwords (encrypted for your Windows user), bookmarks |
 | `browser\` | Website data; each account's login is in `browser\Partitions\<account id>` |
 | `backups\` | Automatic copies of the settings (newest five), copies made before upgrades and imports |
 | `logs\` | `main.log` — records only website names, never full addresses or page content |
 
 - **Export / import:** Settings › Backup and restore › *Export…* saves your groups, accounts (names, addresses, colours, **pictures**) and settings as a `.json` file. With **Include saved passwords** (on when you have any) it also contains your saved passwords, protected by a **file password** you choose (at least 10 characters — write it down; it cannot be recovered). Cookies, website data and history are never exported. *Choose file…* shows a preview first, asks for the file password, and saves a safety copy; a wrong password changes nothing.
 - **Automatic copies:** if the settings file is ever damaged, ZE Browser offers to restore the newest good copy instead of starting empty. Logins are not affected.
-- **Moving to a new computer:** on the old one, *Export…* with *Include saved passwords*. On the new one, download and start ZE Browser, choose **Import a configuration…** on the welcome screen, pick the file and enter the file password. Your accounts, groups, pictures, settings and saved passwords are there. Each website asks you to sign in once (logins never leave a computer): click the key → *Fill* → *Log in*.
+- **Moving to a new computer:** on the old one, *Export…* with *Include saved passwords*. On the new one, download and start ZE Browser, choose **Import a configuration…** on the welcome screen, pick the file and enter the file password. Your accounts, groups, pictures, settings and saved passwords are there. Each website asks you to sign in once (logins never leave a computer): click the key → *Fill* → *Log in*. **Bookmarks** are not part of this file: bring them with Settings › Bookmarks › *Export…* and *Import…*.
 - **Copying the whole folder** to another PC or Windows user also brings accounts and settings, but logins and saved passwords are encrypted for the old Windows user: Settings › Passwords marks them "saved on another computer" — import your export file to restore them.
 
 ## Updating
@@ -180,12 +194,15 @@ All personal data is in the **`data`** folder next to `app`. Treat it like a bro
 | Alt+Home | Home page of the account |
 | Ctrl+F | Find in page |
 | Ctrl+Plus / Ctrl+Minus / Ctrl+0 | Zoom in / out / reset |
+| Ctrl+D | Bookmark this page |
+| Ctrl+Shift+B | Show or hide the bookmarks bar |
+| Ctrl+Shift+O | Bookmarks (in Settings) |
 | F11 | Full screen |
 | Ctrl+, | Settings |
 | Esc | Close settings, dialog or find bar |
 
 These also work while a web page has focus (except Ctrl+K, which websites often use themselves).
-In a **tab window**, Ctrl+L, F5/Ctrl+R, Alt+←/→, Alt+Home, Ctrl+F, Ctrl+Plus/Minus/0 and F11 act on that window, and Ctrl+W closes it (the page goes back to the main window); account and tab shortcuts work in the main window.
+In a **tab window**, Ctrl+L, F5/Ctrl+R, Alt+←/→, Alt+Home, Ctrl+F, Ctrl+Plus/Minus/0 and F11 act on that window, and Ctrl+W closes it (the page goes back to the main window); account, tab and bookmark shortcuts work in the main window.
 
 ## Troubleshooting
 
@@ -209,10 +226,11 @@ In a **tab window**, Ctrl+L, F5/Ctrl+R, Alt+←/→, Alt+Home, Ctrl+F, Ctrl+Plus
 - **Screen sharing is not available.** Websites cannot capture your screen in ZE Browser: the browser engine cannot reliably limit what a website captures, so every request is refused for your safety. Use Chrome or Edge for video calls in which you share your screen.
 - Some sign-in providers (notably "Sign in with Google") may refuse ZE Browser.
 - Notification action buttons and notifications from websites that are not open are not supported.
-- Exports do not contain logins (cookies), open tabs, website permissions or remembered zoom levels: after an import, sign in once per account (the key fills the password) and allow notifications again where needed.
+- Exports do not contain logins (cookies), open tabs, website permissions, remembered zoom levels or bookmarks (use Settings › Bookmarks › *Export…*): after an import, sign in once per account (the key fills the password) and allow notifications again where needed.
 - Saved passwords work only on HTTPS websites and in the page itself (not in sign-in forms embedded from another website).
 - The ad blocker filters network requests only; empty ad spaces can remain.
-- A tab window shows one tab. Downloads started in it are listed in the main window's toolbar.
+- A tab window shows one tab. Downloads started in it are listed in the main window's toolbar. Bookmarks are added and organised in the main window.
+- Bookmarks cannot be dragged yet: move them with *Edit…* or the arrows in Settings › Bookmarks. Bookmarks keep the website icon they had when they were added or imported.
 - Updates are manual (*Check for updates*); ZE Browser bundles its own Chromium.
 
 ## Asking for changes
