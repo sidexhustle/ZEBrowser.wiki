@@ -98,6 +98,7 @@ Use one account's page on your second monitor while you keep working in the main
 ## Accounts and groups
 
 - **Edit:** right-click an account → *Edit account…* (name, address, colour, picture, website icon, notifications). Your login is not affected.
+- **Duplicate:** right-click an account → **Duplicate account** — the quick way to add another login for the same website. The copy has the same website, group, picture, website icon, *Never sleep*, notification setting and remembered website permissions, is called "… (copy)" with a different colour and appears right below the original. It opens the website **signed out**: sign in with the other login, then rename it with *Edit account…*. Sign-ins, saved passwords and open tabs are never copied.
 - **Groups:** create, rename, collapse/expand, reorder and delete groups (Settings › Account groups, or right-click a group). Deleting a group lets you move its accounts elsewhere or delete them.
 - **Order:** Settings › Manage accounts → arrows; right-click → *Move to group*.
 - **Find account:** Ctrl+K.
@@ -132,7 +133,7 @@ Use one account's page on your second monitor while you keep working in the main
 
 - **No telemetry, no account, no cloud.** ZE Browser itself only contacts ad-blocking filter servers (weekly) and GitHub when you click *Check for updates* / *Download and restart*.
 - **Ad and tracker blocking:** one global switch for all accounts and websites (the shield in the toolbar shows how many requests were blocked).
-- **Website permissions** are asked per account and website: notifications, **camera** and **microphone** (separately — allowing one never allows the other), location, reading the clipboard. Answers can be remembered and removed in Settings › Website permissions.
+- **Website permissions** are asked per account and website: notifications, **camera** and **microphone** (separately — allowing one never allows the other), location, reading the clipboard. Answers can be remembered and removed in Settings › Website permissions; a duplicated account starts with the same remembered answers.
 - **Links to other apps** (`mailto:`, `tel:`, app links) open only after you confirm; known dangerous ones are always refused.
 - Web pages run isolated and sandboxed; popups cannot pretend to be other programs.
 - Downloaded files are marked as coming from the internet, so Windows SmartScreen and Office protect you as usual.
