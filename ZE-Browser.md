@@ -31,7 +31,7 @@
 
 | Version | Date | What it is |
 |---|---|---|
-| **1.4.1** | 2026-12-20 | **First release from this repository** — updates now come from here. Websites recognized by name: Facebook, Reddit, Instagram, LinkedIn, eBay and X; accounts of other websites show their address and a globe icon (they stay signed in). **Using an earlier version?** Update once by hand ([Updating](#updating)). [Release notes and download](https://github.com/sidexhustle/ZEBrowser/releases/tag/v1.4.1) |
+| **1.4.1** | 2026-12-20 | **First release from this repository** — updates now come from here. A shorter list of websites is recognized by name; accounts of other websites show their address and a globe icon (they stay signed in). **Using an earlier version?** Update once by hand ([Updating](#updating)). [Release notes and download](https://github.com/sidexhustle/ZEBrowser/releases/tag/v1.4.1) |
 | 1.4.0 | 2026-12-20 | **A tab in its own window** — for example on your second monitor: right-click a tab → *Move to new window*. Use both windows at the same time; closing the window brings the page back; tab windows reopen where they were. |
 | 1.3.0 | 2026-12-20 | **ZE Browser.ico** next to Start.bat and **Create desktop shortcut** (Settings › General): start ZE Browser from a shortcut with its icon, pinnable to the taskbar. |
 | 1.2.0 | 2026-12-20 | **See your saved passwords**: the eye in Settings › Passwords and in the key menu shows a password; Settings can also copy it. |
@@ -58,7 +58,7 @@ Starting it again brings the open window to the front. Two copies in different f
 
 ## First steps
 
-1. Click **Add your first account**. Enter a name (for example *Facebook — Shop*) and the website address (for example `facebook.com`). Choose a colour, a group and optionally a picture or initials.
+1. Click **Add your first account**. Enter a name (for example *Shop*) and the website address (for example `example.com`). Choose a colour, a group and optionally a picture or initials.
 2. The website opens in the new account. **Sign in on the website as usual.** ZE Browser never sees or stores your password; the website keeps you signed in.
 3. Add the next account — even for the same website. Each account is completely separate: separate cookies, logins and storage.
 4. **Click an account in the sidebar to switch.** One click, no menus. The active account is highlighted in the sidebar and its name is shown in the toolbar.
@@ -74,7 +74,7 @@ Tip: accounts of the same website are told apart by name, colour, picture/initia
 - **Downloads:** saved to your Windows *Downloads* folder with progress in the toolbar; *Open* or *Show in folder* from the downloads button.
 - **Uploads and drag-and-drop** into web pages work as in Chrome.
 - **Right-click menu:** copy, paste, *Open link in new tab*, *Open link in default browser*, save or copy images, spelling suggestions.
-- **Unread counts:** numbers like "(3) Facebook" in page titles appear as a badge (or dot) on the account; right-click → *Mark as read*.
+- **Unread counts:** numbers like "(3) Messages" in page titles appear as a badge (or dot) on the account; right-click → *Mark as read*.
 - **Audio indicator:** a speaker icon shows which tab and account play sound.
 - While a menu or dialog is open, a still picture of the page stays visible behind it.
 - **Second monitor:** any tab can move into its own window — see the next section.
@@ -122,7 +122,7 @@ Use one account's page on your second monitor while you keep working in the main
 
 ## Saved passwords
 
-- **Saving:** after you sign in on a secure (HTTPS) website, a bar asks **Save the password for *you@example.com* on *facebook.com* in this account?** → *Save password* or *Not now*. If you later sign in with a different password, it offers **Update password**.
+- **Saving:** after you sign in on a secure (HTTPS) website, a bar asks **Save the password for *you@example.com* on *example.com* in this account?** → *Save password* or *Not now*. If you later sign in with a different password, it offers **Update password**.
 - **Filling:** when a website shows its sign-in form, a **key** appears in the toolbar (next to the ad-blocker shield). Click it → **Fill *you@example.com*** → click the website's *Log in*. No typing. The **eye** next to *Fill* shows the password in the menu.
 - **Saving without signing in:** type the username and password on the page, click the key → **Save the login on this page**.
 - **Managing:** Settings › **Passwords** lists your saved passwords per account (website and username). The **eye** shows a password, the **copy** button copies it, *Delete* removes it; *Offer to save passwords* switches the question off. A shown password hides itself again after 30 seconds.
@@ -190,7 +190,7 @@ In a **tab window**, Ctrl+L, F5/Ctrl+R, Alt+←/→, Alt+Home, Ctrl+F, Ctrl+Plus
 | Problem | What to do |
 |---|---|
 | "Windows protected your PC" | Builds are not code-signed: **More info → Run anyway** (only for ZIPs from the official releases page). |
-| A website says the browser is not supported, or "Sign in with Google" refuses | ZE Browser identifies itself honestly as an Electron-based browser. Use the website's own login (Facebook, Instagram and LinkedIn work). |
+| A website says the browser is not supported, or "Sign in with Google" refuses | ZE Browser identifies itself honestly as an Electron-based browser. Use the website's own login (Instagram and LinkedIn work, for example). |
 | No key in the toolbar on a sign-in page | The key appears only on secure (HTTPS) websites that show a password field in the page itself. Sign in by hand once and choose *Save password*. |
 | A saved password says "saved on another computer" | It was encrypted for another Windows user (copied folder). Import your export file, or sign in and save it again. |
 | An account behaves strangely or shows an old page | Right-click → *Clear website data…* → *Clear cache*. If that does not help: *Sign out and clear everything*, then sign in again. |
