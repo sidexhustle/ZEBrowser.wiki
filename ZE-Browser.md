@@ -1,6 +1,6 @@
 **ZE Browser** is a portable Windows browser for people who keep **many accounts of the same websites** — for example several accounts on the same social network and the same forum, plus Instagram and LinkedIn. Every account has its own separate login that survives restarts, and every account is **one click away** in a permanent sidebar. Chrome or Edge stay your normal browsers; ZE Browser is for multi-account work.
 
-> **Current version: 1.6.0** (stable) — [download it here](https://github.com/sidexhustle/ZEBrowser/releases/latest).
+> **Current version: 1.7.0** (stable) — [download it here](https://github.com/sidexhustle/ZEBrowser/releases/latest).
 > Windows 10 or 11 (64-bit). No installation, no account, no cloud, free.
 
 ---
@@ -32,7 +32,8 @@
 
 | Version | Date | What it is |
 |---|---|---|
-| **1.6.0** | 2026-12-20 | **Bookmarks** shared by all accounts and groups: a bookmarks bar below the address bar with folders, the star (or Ctrl+D) to bookmark a page, and import/export with Chrome and Edge ([Bookmarks](#bookmarks)). [Release notes and download](https://github.com/sidexhustle/ZEBrowser/releases/tag/v1.6.0) |
+| **1.7.0** | 2026-12-20 | **Pictures and icons from a link**: paste the link of an image to use it as an account picture or a bookmark icon (bookmarks can also use an image file); **backups bring everything except logins** — also bookmarks, open tabs and website permissions; bookmarks get their **website icon** when you open the page ([Your data, backups and moving to another PC](#your-data-backups-and-moving-to-another-pc)). [Release notes and download](https://github.com/sidexhustle/ZEBrowser/releases/tag/v1.7.0) |
+| 1.6.0 | 2026-12-20 | **Bookmarks** shared by all accounts and groups: a bookmarks bar below the address bar with folders, the star (or Ctrl+D) to bookmark a page, and import/export with Chrome and Edge ([Bookmarks](#bookmarks)). [Release notes](https://github.com/sidexhustle/ZEBrowser/releases/tag/v1.6.0) |
 | 1.5.0 | 2026-12-20 | **Duplicate account**: right-click an account → *Duplicate account* — a copy with the same website, group, picture, options and remembered website permissions, right below the original; it starts signed out for your other login ([Accounts and groups](#accounts-and-groups)). Fewer websites are recognized by name; accounts of other websites show their address and a globe icon. [Release notes](https://github.com/sidexhustle/ZEBrowser/releases/tag/v1.5.0) |
 | 1.4.1 | 2026-12-20 | **First release from this repository** — updates now come from here. A shorter list of websites is recognized by name; accounts of other websites show their address and a globe icon (they stay signed in). **Using an earlier version?** Update once by hand ([Updating](#updating)). [Release notes](https://github.com/sidexhustle/ZEBrowser/releases/tag/v1.4.1) |
 | 1.4.0 | 2026-12-20 | **A tab in its own window** — for example on your second monitor: right-click a tab → *Move to new window*. Use both windows at the same time; closing the window brings the page back; tab windows reopen where they were. |
@@ -42,7 +43,7 @@
 | 1.0.1 | 2026-12-19 | Fixes *Check for updates* / *Download and restart*, which could not download in 1.0.0. |
 | 1.0.0 | 2026-12-19 | First stable release: everything planned for v0.1–v1.0 is done. Replaced by 1.0.1. |
 
-- **What is planned next:** nothing is scheduled right now. Ideas for more bookmark features (keeping bookmarks in configuration backups, drag and drop, importing straight from an installed Chrome or Edge, icons for bookmarks that have none) wait for your decision on the [project board](https://github.com/users/sidexhustle/projects/3) (view *⭐ Product Dashboard*), where new ideas and bugs you report appear too.
+- **What is planned next:** nothing is scheduled right now. New ideas and bugs you report appear on the [project board](https://github.com/users/sidexhustle/projects/3) (view *⭐ Product Dashboard*).
 - **Downloads:** [GitHub Releases](https://github.com/sidexhustle/ZEBrowser/releases) — from 1.4.1 on; the changes of earlier versions are in the [CHANGELOG](https://github.com/sidexhustle/ZEBrowser/blob/main/CHANGELOG.md). Every release has a ZIP, a release manifest and `SHA256SUMS` (checksums to verify the download).
 
 ## Download and start
@@ -106,7 +107,8 @@ Bookmarks are **shared by all accounts and groups**: the same bookmarks bar is b
 - **Bookmark a page:** click the **star** at the right end of the address bar, or press **Ctrl+D**. A small panel lets you change the name, choose a folder, or **Remove** it. A filled star means the page is already bookmarked (Ctrl+D then edits it instead of adding it again).
 - **Open:** click a bookmark to open it in the current tab. **Ctrl+click** or **middle-click** opens it in a new tab in the background.
 - **Folders:** a folder on the bar opens a menu; folders inside it open submenus — as deep as you like. Bookmarks that do not fit on the bar are in the **»** menu at its end.
-- **Organise:** right-click the bar or a bookmark → *Open in new tab*, *Edit…* (name, address, folder), *Delete*, *Add bookmark…*, *Add folder…*. All bookmarks as a list: **Settings › Bookmarks** (Ctrl+Shift+O) — open folders, edit, move up/down or into another folder (*Edit…*), delete. Deleting a folder that still contains bookmarks asks first.
+- **Organise:** right-click the bar or a bookmark → *Open in new tab*, *Edit…* (name, address, icon, folder), *Delete*, *Add bookmark…*, *Add folder…*. All bookmarks as a list: **Settings › Bookmarks** (Ctrl+Shift+O) — open folders, edit, move up/down or into another folder (*Edit…*), delete. Deleting a folder that still contains bookmarks asks first.
+- **Icons:** a bookmark shows its website's icon — also bookmarks added without one get it once you open their page. To choose another icon: *Edit…* › **From link…** (paste the link of an image and choose *Use*) or **From file…**; **Automatic icon** goes back to the website's icon.
 - **Show or hide the bar:** **Ctrl+Shift+B**, right-click the bar → *Show bookmarks bar*, or Settings › Bookmarks.
 - **From Chrome or Edge to ZE Browser:** in Chrome, *Bookmark manager* (Ctrl+Shift+O) › **⋮** › *Export bookmarks*; in Edge, *Favorites* › **⋯** › *Export favorites*. Then in ZE Browser: Settings › Bookmarks › **Import…** and choose that file. Like in Chrome: if your bookmarks bar is empty, the bookmarks-bar items go onto it and the rest into a folder **Imported**; otherwise everything goes into a new folder **Imported** (or *Imported (1)*, …). Entries that are not web pages (for example bookmarklets) are skipped and counted.
 - **From ZE Browser to Chrome or Edge:** Settings › Bookmarks › **Export…** saves a bookmarks file. In Chrome: *Import bookmarks and settings* › *Bookmarks HTML file*; in Edge: *Import browser data* › *Favorites or bookmarks HTML file*.
@@ -114,6 +116,7 @@ Bookmarks are **shared by all accounts and groups**: the same bookmarks bar is b
 ## Accounts and groups
 
 - **Edit:** right-click an account → *Edit account…* (name, address, colour, picture, website icon, notifications). Your login is not affected.
+- **Picture:** in *Edit account…* choose **Upload image…** (a file) or **Image from link…**: paste the link of an image on the internet and choose *Use*. ZE Browser downloads it only then — without any of your logins — and keeps it only when you press *Save*. Links to your own computer or local network are refused; PNG, JPEG, GIF, WebP and ICO images up to 5 MB work.
 - **Duplicate:** right-click an account → **Duplicate account** — the quick way to add another login for the same website. The copy has the same website, group, picture, website icon, *Never sleep*, notification setting and remembered website permissions, is called "… (copy)" with a different colour and appears right below the original. It opens the website **signed out**: sign in with the other login, then rename it with *Edit account…*. Sign-ins, saved passwords and open tabs are never copied.
 - **Groups:** create, rename, collapse/expand, reorder and delete groups (Settings › Account groups, or right-click a group). Deleting a group lets you move its accounts elsewhere or delete them.
 - **Order:** Settings › Manage accounts → arrows; right-click → *Move to group*.
@@ -165,9 +168,10 @@ All personal data is in the **`data`** folder next to `app`. Treat it like a bro
 | `backups\` | Automatic copies of the settings (newest five), copies made before upgrades and imports |
 | `logs\` | `main.log` — records only website names, never full addresses or page content |
 
-- **Export / import:** Settings › Backup and restore › *Export…* saves your groups, accounts (names, addresses, colours, **pictures**) and settings as a `.json` file. With **Include saved passwords** (on when you have any) it also contains your saved passwords, protected by a **file password** you choose (at least 10 characters — write it down; it cannot be recovered). Cookies, website data and history are never exported. *Choose file…* shows a preview first, asks for the file password, and saves a safety copy; a wrong password changes nothing.
+- **Export / import:** Settings › Backup and restore › *Export…* saves your groups, accounts (names, addresses, colours, **pictures**), settings, **bookmarks** (with icons), the **open tabs** of each account and the **website permissions** you allowed or blocked as a `.json` file. It contains the addresses of your tabs and bookmarks as readable text: keep it private. With **Include saved passwords** (on when you have any) it also contains your saved passwords, protected by a **file password** you choose (at least 10 characters — write it down; it cannot be recovered). *Choose file…* shows a preview first (also how many bookmarks, tabs and permissions, with an option to leave the permissions out), asks for the file password, and saves a copy of your current data; a wrong password changes nothing. Restoring adds the bookmarks like Chrome: onto an empty bookmarks bar, otherwise into a new folder **Imported** — your bookmarks stay. Accounts that are new on that computer open their saved tabs; accounts already there keep theirs.
+- **Never in a backup:** cookies and website storage (your logins — you sign in once per account on the new computer), browsing history, zoom levels, the window size and position, and the download list.
 - **Automatic copies:** if the settings file is ever damaged, ZE Browser offers to restore the newest good copy instead of starting empty. Logins are not affected.
-- **Moving to a new computer:** on the old one, *Export…* with *Include saved passwords*. On the new one, download and start ZE Browser, choose **Import a configuration…** on the welcome screen, pick the file and enter the file password. Your accounts, groups, pictures, settings and saved passwords are there. Each website asks you to sign in once (logins never leave a computer): click the key → *Fill* → *Log in*. **Bookmarks** are not part of this file: bring them with Settings › Bookmarks › *Export…* and *Import…*.
+- **Moving to a new computer:** on the old one, *Export…* with *Include saved passwords*. On the new one, download and start ZE Browser, choose **Import a configuration…** on the welcome screen, pick the file and enter the file password. Your accounts, groups, pictures, settings, bookmarks, open tabs, website permissions and saved passwords are there. Each website asks you to sign in once (logins never leave a computer): click the key → *Fill* → *Log in*.
 - **Copying the whole folder** to another PC or Windows user also brings accounts and settings, but logins and saved passwords are encrypted for the old Windows user: Settings › Passwords marks them "saved on another computer" — import your export file to restore them.
 
 ## Updating
@@ -227,11 +231,12 @@ In a **tab window**, Ctrl+L, F5/Ctrl+R, Alt+←/→, Alt+Home, Ctrl+F, Ctrl+Plus
 - **Screen sharing is not available.** Websites cannot capture your screen in ZE Browser: the browser engine cannot reliably limit what a website captures, so every request is refused for your safety. Use Chrome or Edge for video calls in which you share your screen.
 - Some sign-in providers (notably "Sign in with Google") may refuse ZE Browser.
 - Notification action buttons and notifications from websites that are not open are not supported.
-- Exports do not contain logins (cookies), open tabs, website permissions, remembered zoom levels or bookmarks (use Settings › Bookmarks › *Export…*): after an import, sign in once per account (the key fills the password) and allow notifications again where needed.
+- Backups do not contain logins (cookies and website storage), history, zoom levels, the window size and position or the download list: after an import, sign in once per account (the key fills the password).
 - Saved passwords work only on HTTPS websites and in the page itself (not in sign-in forms embedded from another website).
 - The ad blocker filters network requests only; empty ad spaces can remain.
 - A tab window shows one tab. Downloads started in it are listed in the main window's toolbar. Bookmarks are added and organised in the main window.
-- Bookmarks cannot be dragged yet: move them with *Edit…* or the arrows in Settings › Bookmarks. Bookmarks keep the website icon they had when they were added or imported.
+- Bookmarks cannot be dragged: move them with *Edit…* or the arrows in Settings › Bookmarks. A bookmark gets its website's icon only for exactly its address (a page that moves you elsewhere keeps the globe until you choose an icon).
+- Images from links: some websites refuse direct downloads of their images or need you to be signed in; then save the image and use *From file…* / *Upload image…*.
 - Updates are manual (*Check for updates*); ZE Browser bundles its own Chromium.
 
 ## Asking for changes
