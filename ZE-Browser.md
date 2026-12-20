@@ -42,7 +42,7 @@
 | 1.0.1 | 2026-12-19 | Fixes *Check for updates* / *Download and restart*, which could not download in 1.0.0. |
 | 1.0.0 | 2026-12-19 | First stable release: everything planned for v0.1–v1.0 is done. Replaced by 1.0.1. |
 
-- **What is planned next:** nothing is open right now. New ideas and bugs you report appear on the [project board](https://github.com/users/sidexhustle/projects/3) (view *⭐ Product Dashboard*).
+- **What is planned next:** nothing is scheduled right now. Ideas for more bookmark features (keeping bookmarks in configuration backups, drag and drop, importing straight from an installed Chrome or Edge, icons for bookmarks that have none) wait for your decision on the [project board](https://github.com/users/sidexhustle/projects/3) (view *⭐ Product Dashboard*), where new ideas and bugs you report appear too.
 - **Downloads:** [GitHub Releases](https://github.com/sidexhustle/ZEBrowser/releases) — from 1.4.1 on; the changes of earlier versions are in the [CHANGELOG](https://github.com/sidexhustle/ZEBrowser/blob/main/CHANGELOG.md). Every release has a ZIP, a release manifest and `SHA256SUMS` (checksums to verify the download).
 
 ## Download and start
