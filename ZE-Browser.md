@@ -43,7 +43,7 @@
 | 1.0.1 | 2026-12-19 | Fixes *Check for updates* / *Download and restart*, which could not download in 1.0.0. |
 | 1.0.0 | 2026-12-19 | First stable release: everything planned for v0.1–v1.0 is done. Replaced by 1.0.1. |
 
-- **What is planned next:** nothing is open right now. New ideas and bugs you report appear on the [project board](https://github.com/sidexhustle?tab=projects) (project *ZE Browser*, view *⭐ Product Dashboard*).
+- **What is planned next:** nothing is open right now. New ideas and bugs you report appear on the [project board](https://github.com/users/sidexhustle/projects/3) (view *⭐ Product Dashboard*).
 - **Downloads:** [GitHub Releases](https://github.com/sidexhustle/ZEBrowser/releases) — from 1.4.1 on; the changes of earlier versions are in the [CHANGELOG](https://github.com/sidexhustle/ZEBrowser/blob/main/CHANGELOG.md). Every release has a ZIP, a release manifest and `SHA256SUMS` (checksums to verify the download).
 
 ## Download and start
@@ -235,7 +235,7 @@ In a **tab window**, Ctrl+L, F5/Ctrl+R, Alt+←/→, Alt+Home, Ctrl+F, Ctrl+Plus
 
 ## Asking for changes
 
-Open a [new issue](https://github.com/sidexhustle/ZEBrowser/issues/new/choose) and choose a template — **Quick task** needs only a title (a screenshot helps for bugs). The AI agents that develop ZE Browser complete the details, ask you only when a decision is needed (status *Waiting for Owner* on the [project board](https://github.com/sidexhustle?tab=projects)), implement, test and release it.
+Open a [new issue](https://github.com/sidexhustle/ZEBrowser/issues/new/choose) and choose a template — **Quick task** needs only a title (a screenshot helps for bugs). The AI agents that develop ZE Browser complete the details, ask you only when a decision is needed (status *Waiting for Owner* on the [project board](https://github.com/users/sidexhustle/projects/3)), implement, test and release it.
 
 Security problems: please report them privately (repository *Security* tab → *Report a vulnerability*).
 
@@ -243,5 +243,5 @@ Security problems: please report them privately (repository *Security* tab → *
 
 - **Licence:** [MIT](https://github.com/sidexhustle/ZEBrowser/blob/main/LICENSE). The download lists all bundled open-source components in `app\THIRD-PARTY-NOTICES.txt`.
 - **Source code:** <https://github.com/sidexhustle/ZEBrowser>. Development is done by AI coding agents following [AGENTS.md](https://github.com/sidexhustle/ZEBrowser/blob/main/AGENTS.md); technical documentation is in the repository.
-- **Project board:** [ZE Browser project](https://github.com/sidexhustle?tab=projects) — *⭐ Product Dashboard* shows what needs your attention.
+- **Project board:** [ZE Browser project](https://github.com/users/sidexhustle/projects/3) — *⭐ Product Dashboard* shows what needs your attention.
 - **Changes per version:** [CHANGELOG](https://github.com/sidexhustle/ZEBrowser/blob/main/CHANGELOG.md).
