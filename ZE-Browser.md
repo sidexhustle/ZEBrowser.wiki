@@ -1,6 +1,6 @@
 **ZE Browser** is a portable Windows browser for people who keep **many accounts of the same websites** — for example several accounts on the same social network and the same forum, plus Instagram and LinkedIn. Every account has its own separate login that survives restarts, and every account is **one click away** in a permanent sidebar. Chrome or Edge stay your normal browsers; ZE Browser is for multi-account work.
 
-> **Current version: 1.4.1** (stable) — [download it here](https://github.com/sidexhustle/ZEBrowser/releases/latest).
+> **Current version: 1.5.0** (stable) — [download it here](https://github.com/sidexhustle/ZEBrowser/releases/latest).
 > Windows 10 or 11 (64-bit). No installation, no account, no cloud, free.
 
 ---
@@ -31,7 +31,8 @@
 
 | Version | Date | What it is |
 |---|---|---|
-| **1.4.1** | 2026-12-20 | **First release from this repository** — updates now come from here. A shorter list of websites is recognized by name; accounts of other websites show their address and a globe icon (they stay signed in). **Using an earlier version?** Update once by hand ([Updating](#updating)). [Release notes and download](https://github.com/sidexhustle/ZEBrowser/releases/tag/v1.4.1) |
+| **1.5.0** | 2026-12-20 | **Duplicate account**: right-click an account → *Duplicate account* — a copy with the same website, group, picture, options and remembered website permissions, right below the original; it starts signed out for your other login ([Accounts and groups](#accounts-and-groups)). Fewer websites are recognized by name; accounts of other websites show their address and a globe icon. [Release notes and download](https://github.com/sidexhustle/ZEBrowser/releases/tag/v1.5.0) |
+| 1.4.1 | 2026-12-20 | **First release from this repository** — updates now come from here. A shorter list of websites is recognized by name; accounts of other websites show their address and a globe icon (they stay signed in). **Using an earlier version?** Update once by hand ([Updating](#updating)). [Release notes](https://github.com/sidexhustle/ZEBrowser/releases/tag/v1.4.1) |
 | 1.4.0 | 2026-12-20 | **A tab in its own window** — for example on your second monitor: right-click a tab → *Move to new window*. Use both windows at the same time; closing the window brings the page back; tab windows reopen where they were. |
 | 1.3.0 | 2026-12-20 | **ZE Browser.ico** next to Start.bat and **Create desktop shortcut** (Settings › General): start ZE Browser from a shortcut with its icon, pinnable to the taskbar. |
 | 1.2.0 | 2026-12-20 | **See your saved passwords**: the eye in Settings › Passwords and in the key menu shows a password; Settings can also copy it. |
